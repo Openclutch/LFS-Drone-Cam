@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\DroneCam.Core\DroneCam.Core.csproj" />
+  </ItemGroup>
+  <PropertyGroup><OutputType>Exe</OutputType></PropertyGroup>
+</Project>

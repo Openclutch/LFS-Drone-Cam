@@ -1,0 +1,32 @@
+{
+  "lfsHost": "127.0.0.1",
+  "lfsPort": 29999,
+  "updateRateHz": 60,
+  "deadZone": 0.06,
+  "responseCurve": "Squared",
+  "worldRelativeVertical": true,
+  "normalTranslationSpeedMps": 8.0,
+  "precisionTranslationSpeedMps": 1.5,
+  "fastTranslationSpeedMps": 28.0,
+  "normalRotationSpeedDegS": 60.0,
+  "precisionRotationSpeedDegS": 20.0,
+  "fastRotationSpeedDegS": 100.0,
+  "speedSensitivity": 1.0,
+  "maxRollDeg": 15.0,
+  "lfsInterpolationMs": 80,
+  "levelPitchWithButton2": false,
+  "gimbalLock": true,
+  "inputSmoothing": 0.15,
+  "flightInertiaSeconds": 0.75,
+  "followDistanceM": 8.0,
+  "followHeightM": 5.0,
+  "axes": [
+    { "sourceAxis": 0, "inverted": false, "sensitivity": 1.0, "strength": 1.0, "smoothing": 0.15 },
+    { "sourceAxis": 1, "inverted": false, "sensitivity": 1.0, "strength": 1.0, "smoothing": 0.15 },
+    { "sourceAxis": 2, "inverted": false, "sensitivity": 1.0, "strength": 1.0, "smoothing": 0.15 },
+    { "sourceAxis": 3, "inverted": false, "sensitivity": 1.0, "strength": 1.0, "smoothing": 0.15 },
+    { "sourceAxis": 4, "inverted": false, "sensitivity": 1.0, "strength": 1.0, "smoothing": 0.15 },
+    { "sourceAxis": 5, "inverted": false, "sensitivity": 1.0, "strength": 1.0, "smoothing": 0.15 }
+  ],
+  "presets": []
+}
